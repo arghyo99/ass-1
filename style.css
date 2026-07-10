@@ -1,8 +1,267 @@
 *{
     margin: 0;
     padding: 0;
+     font-family: "Inter", sans-serif;
 }
 
-h1{
-    background-color: red;
+/* connom marital */
+.same{
+    max-width: 1200px;
+    margin: auto;
+}
+
+.common-btn{
+    background-color: #1D4ED8 ;
+    padding: 10px 30px;
+    font-weight: bold;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+
+
+}
+
+
+/* nave bar style start */
+
+
+.nav-parents{
+    display: flex;
+    justify-content: space-between;
+    padding: 20px 0px ;
+}
+
+.manu-parents{
+    align-items: center;
+    display: flex;
+}
+
+.manu-parents>a{
+    text-decoration: none;
+    color: #575757;
+    margin-right: 10px;
+    
+}
+
+/* nave bar style end */
+
+
+/* hero section start  */
+
+.hero-parents{
+    background-image: linear-gradient(rgba(0, 0, 0, 0.65), rgba(0, 0, 0, 0.65)), url('./image/banner.jpg');    
+    background-size: cover;      
+    background-position: center;  
+    background-repeat: no-repeat;
+    min-height: 80vh;
+}
+
+.hero-text{
+    color: white !important;
+
+}
+.hero-start{
+    text-align: center;
+}
+
+.text-continer{
+padding-top: 100px;
+}
+
+.hero-text-h2{
+    font-size: 80px;
+    margin-bottom: 20px;
+    font-weight: bold
+}
+
+.hero-text-p {
+display: flex;
+font-size: 15px;
+width: 550px;
+text-align: center;
+margin: 20px auto;
+padding-bottom: 300px;
+
+}
+
+.Reg-but-1 {
+    height: 50px;
+    width: 200px;
+}
+
+
+/* hero section end  */
+
+
+
+/* Meet the Speakers style start  */
+
+
+.Meet-the-Speakers-parents{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: 100px auto;
+}
+
+
+.card-parents{
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    gap: 10px;
+    margin-top: 100px;
+}
+.Meet-the-Speakers-h2{
+    font-size: 56px ;
+    font-weight: bold;
+}
+
+.card{
+    
+    border-radius: 20px;
+   overflow: hidden;
+    border:1px solid #E5E7EB;
+    margin-top: 10px;
+
+}
+
+.text-ariya{
+    padding: 30px;
+}
+
+.text-ariya > a{
+    text-decoration: none;
+    color: #2563EB;
+}
+
+.Meet-the-Speakers-persone-name{
+    margin-top: 10px;
+    font-size: 20px;
+    color: #0D1B2A;
+
+}
+
+.Meet-the-Speakers-persone-caption{
+    color: #575757;
+    font-size: 14px;
+    padding-top: 5px;
+}
+
+
+/* Meet the Speakers style end  */
+
+
+
+/* Secure Your Spot part style start  */
+
+
+.Secure-Your-Spot-parents{
+    display: flex;
+    flex-direction: column;
+    margin: 100px auto;
+    text-align: center;
+}
+
+.Secure-Your-Spot-hearer{
+    color: #0D1B2A;
+    font-weight: bold;
+    font-size: 48px;
+}
+
+.Secure-Your-Spot-decription{
+    color: #575757;
+    font-size: 16px;
+    padding-top: 10px;
+    padding-bottom: 30px;
+}
+
+
+.Secure-Your-Spot-card-parents{
+    display: flex;
+    flex-direction: row;
+    margin: 30px auto;
+}
+
+.Secure-Your-Spot-card{
+    border: 1px solid red;
+    text-align: start;
+    padding: 20px;
+    margin-right: 15px;
+    border-radius: 15px;
+    border:1px solid #E5E7EB;
+}
+
+
+.Secure-Your-Spot-card-versone{
+    color:#888888 ;
+    font-size: 13px;
+}
+.Secure-Your-Spot-card-price{
+    color: #0D1B2A;
+    font-size: 44px ;
+    font-weight: bold;
+}
+
+.Secure-Your-Spot-card-quantity{
+    color: #888888;
+    font-size: 13px;
+margin-bottom: 20px;
+}
+
+.horizontal{
+    border: 0.001px solid #E5E7EB ;
+}
+
+.card-survice{
+    align-items: start;
+    margin-top: 20px;
+}
+
+.card-dot{
+    color: #2563EB ;
+}
+
+.card-text{
+    color:#333333 ;
+    font-size: 14px;
+margin-bottom: 15px;
+}
+
+.button-bacground-remove{
+    background-color: white;
+    color: #2563EB;
+    border: 1px solid;
+    width: 236px;
+}
+
+.different-look{
+    background-color: #0D1B2A ;
+
+}
+
+.color-white{
+    color: #FFFFFF;
+}
+
+.pro-color{
+    color: #93C5FD;
+}
+
+.text-card-color{
+    color: #CFD1D4 ;
+}
+
+.hr-dark{
+    border: 0.001px solid #25313F ;
+
+}
+
+.button-size{
+   width: 236px;
+}
+
+.button-border-bacground{
+    color: #0D1B2A;
+    border: 1px solid;
 }
