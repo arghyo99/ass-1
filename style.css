@@ -265,3 +265,155 @@ margin-bottom: 15px;
     color: #0D1B2A;
     border: 1px solid;
 }
+
+
+
+/* ai ssection style  */
+
+.schedule-section {
+    background: #0a0a12;
+    padding: 80px 20px;
+    color: #fff;
+    border-top: 1px solid rgba(255,255,255,0.05);
+    border-bottom: 1px solid rgba(255,255,255,0.05);
+}
+
+.container {
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.section-title {
+    font-size: 2.8rem;
+    font-weight: 700;
+    text-align: center;
+    color: #fff;
+    margin-bottom: 10px;
+}
+
+.section-subtitle {
+    text-align: center;
+    color: #8888aa;
+    font-size: 1.2rem;
+    margin-bottom: 40px;
+}
+
+.schedule-tabs {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-bottom: 40px;
+}
+
+.tab {
+    background: rgba(255,255,255,0.05);
+    border: 1px solid rgba(255,255,255,0.08);
+    color: #8888aa;
+    padding: 12px 28px;
+    border-radius: 30px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.tab.active {
+    background: #6a8cff;
+    color: #fff;
+    border-color: #6a8cff;
+}
+
+.tab:hover {
+    background: rgba(106,140,255,0.15);
+    color: #fff;
+}
+
+.schedule-grid {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.schedule-item {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    background: rgba(255,255,255,0.03);
+    border: 1px solid rgba(255,255,255,0.06);
+    border-radius: 14px;
+    padding: 20px 30px;
+    transition: 0.3s;
+}
+
+.schedule-item:hover {
+    background: rgba(255,255,255,0.06);
+    border-color: rgba(106,140,255,0.2);
+    transform: translateX(8px);
+}
+
+.time {
+    font-weight: 700;
+    font-size: 1.1rem;
+    color: #6a8cff;
+    min-width: 100px;
+}
+
+.content h4 {
+    font-size: 1.1rem;
+    color: #fff;
+    margin-bottom: 4px;
+}
+
+.content p {
+    color: #9999bb;
+    font-size: 0.95rem;
+    margin: 0;
+}
+
+.track {
+    display: inline-block;
+    background: rgba(106,140,255,0.12);
+    color: #6a8cff;
+    font-size: 0.75rem;
+    padding: 3px 12px;
+    border-radius: 20px;
+    margin-top: 6px;
+}
+
+.schedule-cta {
+    text-align: center;
+    margin-top: 40px;
+}
+
+.btn {
+    display: inline-block;
+    background: transparent;
+    border: 2px solid #6a8cff;
+    color: #6a8cff;
+    padding: 14px 40px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #6a8cff;
+    color: #fff;
+}
+
+@media (max-width: 768px) {
+    .schedule-item {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 10px;
+    }
+    .time {
+        min-width: auto;
+    }
+    .section-title {
+        font-size: 2rem;
+    }
+    .schedule-tabs {
+        flex-wrap: wrap;
+    }
+}
